@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+# Point this to z/OS Connect (or WireMock during tests)
+mainframe:
+  base-url: http://localhost:9090
